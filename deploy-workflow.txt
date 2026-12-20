@@ -26,6 +26,7 @@ jobs:
           mkdir -p _site
           cp index.html manifest.webmanifest icon.png sw.js news.json _site/
           cp leopard-wallpaper.png monogram.ttf FONT-LICENSE.txt CREDITS.txt _site/
+          unzip -q girlies-icon-assets.zip -d _site/
       - name: Fetch BBC headline feeds
         run: python3 update_news.py _site/news.json || echo "News refresh unavailable; publisher links remain accessible."
       - uses: actions/upload-pages-artifact@v4

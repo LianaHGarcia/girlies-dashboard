@@ -1,4 +1,4 @@
-GIRLIES — ATELIER, IDEAS & STUDY UPDATE
+GIRLIES — OVERDRAFT, ATELIER, IDEAS & STUDY UPDATE
 1. In your existing dashboard, Settings > Export backup. Keep original assignment documents separately.
 2. Download and extract this outer ZIP once. Replace index.html, sw.js and girlies-icon-assets.zip in your existing Girlies GitHub repository. Keep the inner ZIP intact. Do not change a working deploy.yml.
 3. Wait for the Actions workflow to succeed, then refresh your existing dashboard. Do not clear browser/site data or remove the installed app.
@@ -6,3 +6,6 @@ GIRLIES — ATELIER, IDEAS & STUDY UPDATE
 5. Settings > Do you work or study? > Working and studying or Studying > Save preferences. Study appears in Menu. Create an assignment with a due date, then add documents by type. The Home page lists open deadlines within seven days.
 6. Documents are stored locally in IndexedDB on this device, not uploaded to GitHub, not synced with other devices, and not included in JSON backups. Keep originals. Clearing website data may erase them. The dashboard can open/download saved copies, not edit the actual office document in place. Supported PDFs, office files, text and common images: up to 20 MB per file. Browser storage limits apply.
 Existing records, currency, setup, themes, monogram icons, rooms, challenges and notifications continue to use the existing dashboard storage and configuration. The existing office room illustration is retained.
+
+OVERDRAFT UPDATE
+Money > Overdraft payoff (or My World > Vault > Manage repayments). Add an account nickname, the positive amount still owed, optional limit and monthly repayment target. Add more accounts if needed. Select your payday budget month and use Edit month plan to allocate repayments. Logging an actual repayment reduces the outstanding balance and counts in that month's budget. The budget subtracts the greater of planned or actual repayments for each account, never both; do not duplicate repayments under purchases or bills. Changes to balance from interest/new borrowing can be entered with Edit. Estimates assume no further interest, fees or borrowing. There is no bank connection or automatic transfer. A cleared account stays available with its history. Removing a tracker deletes its records and changes historical allocations. All records are stored locally and included in the dashboard JSON backup; study attachment files still need separate backup.

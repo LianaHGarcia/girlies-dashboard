@@ -29,10 +29,12 @@ jobs:
           unzip -q girlies-icon-assets.zip -d _site/
       - name: Fetch BBC headline feeds
         run: python3 update_news.py _site/news.json || echo "News refresh unavailable; publisher links remain accessible."
-      - uses: actions/upload-pages-artifact@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: _site
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: _site
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

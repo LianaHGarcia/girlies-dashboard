@@ -17,3 +17,5 @@ LAYOUT UPDATE
 Small accessible action icons stay at the top-right of entries and section headings; helper icons open concise guidance without taking up permanent space. Custom room Add entry/Create room buttons align to the right with spacing. Forms, cards, headings and lists use consistent gaps and responsive spacing. Main navigation, themes, assets, local storage keys and room data are unchanged. Install the three files as before; keep the inner asset ZIP intact.
 
 ROOM LAYOUT FIX: Custom-room controls are rendered as compact icons with stable top-right positioning; entry buttons have a separate right-aligned footer, and popup close controls stay at the top right even on small screens. Existing data and themes remain unchanged.
+
+IMAGE ALIGNMENT: Every room card uses a uniform square image frame. Uploaded photos crop to fit without changing the original, and room banners use a consistent 2:1 frame. Existing data and image choices are preserved.

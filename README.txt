@@ -12,3 +12,6 @@ Money > Overdraft payoff (or My World > Vault > Manage repayments). Add an accou
 
 CUSTOM ROOMS
 My World > Create a room. Name it, choose a purpose or a blank room, select an included cover or upload your own JPG, PNG or WebP (up to 15 MB). Photos are compressed locally to small JPEGs and saved in the dashboard's local data and JSON backup. No image is sent to GitHub or the notification service. Add and rearrange sections as needed: checklist, notebook, project tracker (status and deadline), resource links, progress tracker (value / optional target). Rename sections, edit entries and remove them. Existing custom room notes migrate to a checklist with completion state retained. Built-in rooms are unchanged. Local browser storage limits apply; export backup regularly. Assignment document attachments remain excluded from JSON backup as before.
+
+LAYOUT UPDATE
+Small accessible action icons stay at the top-right of entries and section headings; helper icons open concise guidance without taking up permanent space. Custom room Add entry/Create room buttons align to the right with spacing. Forms, cards, headings and lists use consistent gaps and responsive spacing. Main navigation, themes, assets, local storage keys and room data are unchanged. Install the three files as before; keep the inner asset ZIP intact.
